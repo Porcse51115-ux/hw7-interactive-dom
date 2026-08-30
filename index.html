@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework 7 — Interactive DOM Project</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Interactive DOM Project</h1>
+        <p>Three JavaScript interactions demonstrating DOM manipulation</p>
+    </header>
+
+    <main>
+
+        <!-- 1. Button changes content -->
+        <section>
+            <h2>1. Button Changes Content</h2>
+            <p>Click the button to cycle through fun facts about trucking.</p>
+            <div class="demo-area">
+                <p id="fact-display" class="fact-text">Click the button to see a fact!</p>
+                <button id="fact-button">Next Fact</button>
+            </div>
+        </section>
+
+        <!-- 2. Style changes on input -->
+        <section>
+            <h2>2. Style Changes on Input</h2>
+            <p>Type a valid CSS color name or hex code (e.g. <code>tomato</code>, <code>#3498db</code>) and the preview box updates in real time.</p>
+            <div class="demo-area">
+                <label for="color-input">Color:</label>
+                <input type="text" id="color-input" placeholder="e.g. steelblue, #e8a33d">
+                <div id="color-preview" class="color-box">Preview</div>
+            </div>
+        </section>
+
+        <!-- 3. Dynamic list -->
+        <section>
+            <h2>3. Dynamic List</h2>
+            <p>Add items to the list below. Click the &times; button on any item to remove it.</p>
+            <div class="demo-area">
+                <div class="list-controls">
+                    <label for="list-input">New item:</label>
+                    <input type="text" id="list-input" placeholder="Type something...">
+                    <button id="add-button">Add</button>
+                </div>
+                <ul id="dynamic-list"></ul>
+                <p id="empty-msg" class="empty-text">No items yet — add one above!</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Matt Sheaffer — Homework 7</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

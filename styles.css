@@ -1,0 +1,173 @@
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f5f5f0;
+    color: #1b1b1b;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #0b1f33;
+    color: #f5f5f0;
+    padding: 32px 24px;
+    text-align: center;
+}
+header h1 { color: #fff; margin: 0 0 8px 0; }
+header p  { margin: 0; color: #e8a33d; font-style: italic; }
+
+footer {
+    background-color: #0b1f33;
+    color: #f5f5f0;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+main {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+section {
+    background-color: #fff;
+    border: 1px solid #e0dcd2;
+    border-radius: 8px;
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+h2 {
+    color: #0b1f33;
+    border-bottom: 3px solid #e8a33d;
+    padding-bottom: 8px;
+    margin-top: 0;
+}
+
+code {
+    background: #eee;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 0.9em;
+}
+
+.demo-area {
+    background-color: #f5f5f0;
+    border: 1px solid #e0dcd2;
+    border-radius: 6px;
+    padding: 20px;
+    margin-top: 12px;
+}
+
+/* --- Section 1: Fact button --- */
+.fact-text {
+    font-size: 1.05em;
+    min-height: 48px;
+    margin: 0 0 16px 0;
+}
+
+button {
+    background-color: #0b1f33;
+    color: #fff;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 4px;
+    font-size: 0.95em;
+    font-weight: 600;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #e8a33d;
+    color: #0b1f33;
+}
+button:focus {
+    outline: 2px solid #e8a33d;
+    outline-offset: 2px;
+}
+
+/* --- Section 2: Color preview --- */
+label {
+    font-weight: 600;
+    margin-right: 8px;
+}
+
+input[type="text"] {
+    padding: 8px 12px;
+    border: 2px solid #e0dcd2;
+    border-radius: 4px;
+    font-size: 1em;
+    width: 200px;
+}
+input[type="text"]:focus {
+    outline: 2px solid #e8a33d;
+    outline-offset: 1px;
+    border-color: #e8a33d;
+}
+
+.color-box {
+    margin-top: 16px;
+    width: 100%;
+    height: 80px;
+    background-color: #e0dcd2;
+    border: 3px solid #ccc;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    color: #555;
+    font-size: 1.1em;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+/* --- Section 3: Dynamic list --- */
+.list-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+.list-controls input {
+    flex: 1;
+    min-width: 150px;
+}
+
+#dynamic-list {
+    list-style: none;
+    padding: 0;
+    margin: 16px 0 0 0;
+}
+
+#dynamic-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    border: 1px solid #e0dcd2;
+    border-left: 4px solid #e8a33d;
+    border-radius: 4px;
+    padding: 10px 14px;
+    margin-bottom: 8px;
+}
+
+.remove-btn {
+    background: none;
+    border: none;
+    color: #c0392b;
+    font-size: 1.3em;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 0 6px;
+    line-height: 1;
+}
+.remove-btn:hover {
+    color: #e74c3c;
+}
+
+.empty-text {
+    color: #888;
+    font-style: italic;
+    margin: 12px 0 0 0;
+}
